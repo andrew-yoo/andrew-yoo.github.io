@@ -31,4 +31,4 @@ Hello, thanks for stopping by!
 
 I'm Andrew, a high school senior. I love learning math and writing crappy code.
 
-Sometimes, I solve puzzles.
+Sometimes, I solve [puzzles](./puzzles/).
