@@ -3,7 +3,7 @@ layout: post
 title: Andy's Afternoon Amble
 date: 2026-09-01 19:00:00-0400
 description: Jane Street Puzzle, August 2026
-tags: 
+tags: math
 categories: puzzles
 giscus_comments: false
 related_posts: true
