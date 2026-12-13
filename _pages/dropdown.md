@@ -1,10 +1,10 @@
 ---
 layout: page
-title: submenus
+title: misc
 nav: true
 nav_order: 8
 dropdown: true
 children:
-  - title: blog
-    permalink: /blog/
+  - title: puzzles
+    permalink: /puzzles/
 ---
